@@ -1,0 +1,21 @@
+{
+ "runs": [
+  {
+   "id": "2026-12-b4579",
+   "date": "2026-12-12",
+   "build": "4579",
+   "commit": "3bae7db7966341688c93a7a42ab5c6f12edf33c3",
+   "autotests": "4bc6389c3cf6d12952a46c091458e10582f47858",
+   "summary": {
+    "vulkan": {
+     "matched": 0,
+     "total": 10
+    },
+    "opengl": {
+     "matched": 0,
+     "total": 10
+    }
+   }
+  }
+ ]
+}
